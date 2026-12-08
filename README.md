@@ -2,16 +2,19 @@
 # Achyuth Kumar Kummari
 
 Software Engineer specializing in Java, distributed systems, 
-and cloud-native applications. I build scalable backend services, 
-event-driven microservices, and AI-powered engineering solutions.
+and cloud-native applications. I build backend services, 
+event-driven microservices, and AI-powered full-stack applications.
 
 ---
 
-## Featured Projects & Open Source
+## Featured Projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| ChangeGuard AI (In Development) | Pre-merge software risk detection using static analysis, event-driven processing, and citation-backed AI risk assessment | Java, Spring Boot, Spring AI, MCP, Redis, pgvector, AWS, Kubernetes |
+| ChangeGuard AI (In Development) | Pre-merge software risk detection using static analysis, asynchronous processing, and citation-backed AI risk assessment | Java, Spring Boot, Spring AI, MCP, pgvector, Redis, AWS SQS, Lambda, EKS |
+| NovusChat | Multi-tenant AI chatbot SaaS platform with hybrid RAG, document processing, web crawling, voice interaction, human handoff, and subscription billing | Python, FastAPI, Next.js, PostgreSQL, Qdrant, Redis, Docker, OpenAI, Stripe |
+| Khatib Law Chatbot | AI-powered chatbot for legal information assistance and conversational user support | Generative AI, LLM APIs |
+| API Rate Limiting | Backend rate-limiting project focused on controlling incoming API requests and protecting services from excessive traffic | API Design, Rate Limiting, Backend Engineering |
 | [Checkstyle](https://github.com/checkstyle/checkstyle) | Open-source contributor with 70+ merged PRs, improving static analysis rules, violation detection, and regression testing | Java, Maven, JUnit, GitHub |
 
 ---
@@ -20,17 +23,17 @@ event-driven microservices, and AI-powered engineering solutions.
 
 **Languages** Java · Python · SQL · TypeScript · JavaScript
 
-**Backend Engineering** Spring Boot · Spring MVC · Spring Security · Spring Data JPA · Hibernate · REST APIs · gRPC · OpenAPI
+**Backend Engineering** Spring Boot · Spring MVC · Spring Security · Spring Data JPA · Hibernate · FastAPI · REST APIs · gRPC · OpenAPI
 
-**Distributed Systems** Microservices · Apache Kafka · Google Cloud Pub/Sub · Event-driven architecture · Redis · Idempotency · Fault tolerance · Spring Batch
+**Distributed Systems** Microservices · Apache Kafka · Google Cloud Pub/Sub · Event-driven architecture · Redis · Idempotency · Fault tolerance · Rate limiting · Spring Batch
 
-**Frontend** Angular · React · Next.js · Redux · TypeScript
+**Frontend** Angular · React · Next.js · Redux · Tailwind CSS
 
-**Databases** PostgreSQL · MySQL · Oracle · Redis · pgvector
+**Databases & Storage** PostgreSQL · MySQL · Oracle · Redis · Qdrant · pgvector · Supabase
 
-**Cloud & Infrastructure** AWS (EKS, Lambda, SQS, S3, RDS, IAM, CloudWatch) · GCP (GKE, Cloud Run, Pub/Sub) · Docker · Kubernetes · Terraform
+**Generative AI** Spring AI · RAG · MCP · Hybrid search · BM25 · LLM APIs · Embeddings · Semantic search · Multi-agent systems · STT/TTS
 
-**Generative AI** Spring AI · RAG · MCP · LLM APIs · Embeddings · Semantic search · Vector databases
+**Cloud & Infrastructure** AWS (EKS, Lambda, SQS, S3, RDS, IAM, CloudWatch) · GCP (GKE, Cloud Run, Pub/Sub) · Docker · Kubernetes · Terraform · Nginx
 
 **DevOps & CI/CD** GitHub Actions · Jenkins · Maven · Git
 
@@ -38,7 +41,7 @@ event-driven microservices, and AI-powered engineering solutions.
 
 **Observability** Dynatrace · Grafana · Prometheus · Datadog
 
-**Security** OAuth2 · JWT · RBAC
+**Security** OAuth2 · JWT · RBAC · Tenant isolation
 
 ---
 
@@ -46,9 +49,20 @@ event-driven microservices, and AI-powered engineering solutions.
 
 **[Checkstyle](https://github.com/checkstyle/checkstyle) | 70+ merged PRs**
 
-Contributing to a large-scale Java static analysis framework through
-rule-validation fixes, regression testing, code refactoring,
-and build improvements.
+Contributions to a large-scale Java static analysis framework,
+including rule-validation fixes, violation detection, regression
+testing, code refactoring, and Maven build improvements.
+
+---
+
+## Engineering Interests
+
+- Scalable backend systems and API design
+- Distributed systems and event-driven architectures
+- Cloud-native applications and infrastructure
+- Generative AI and intelligent automation
+- Software reliability, performance, and security
+- AI-assisted software development
 
 ---
 
@@ -64,6 +78,6 @@ Vasavi College of Engineering
 
 ## Reach me
 
-- Email: [achyuthkumar.dev@gmail.com](mailto:achyuthkumar.dev@gmail.com)
-- LinkedIn: [linkedin.com/in/achyuth8055](https://linkedin.com/in/achyuth8055)
-- LeetCode: [leetcode.com/u/achyuth8055](https://leetcode.com/u/achyuth8055)
+📫 [achyuthkumar.dev@gmail.com](mailto:achyuthkumar.dev@gmail.com)
+
+[LinkedIn](https://linkedin.com/in/achyuth8055) · [LeetCode](https://leetcode.com/u/achyuth8055)
